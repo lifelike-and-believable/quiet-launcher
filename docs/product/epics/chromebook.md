@@ -2,7 +2,7 @@
 id: epic-chromebook
 status: approved
 derived-from:
-  - requirements-chromebook#REQ-chromebook-1: 28894598d5df
+  - requirements-chromebook#REQ-chromebook-1: 6c22fd064b03
   - requirements-chromebook#REQ-chromebook-2: b95df4d33199
   - requirements-chromebook#REQ-chromebook-3: ccc620e173b8
   - requirements-chromebook#REQ-chromebook-4: c9e62cf62621

@@ -18,7 +18,9 @@ decided. On 2026-11-17 the project lead accepted the agent's proposals and chang
 launcher does not replace Chrome's new tab page, and comes up only with its shortcut
 (REQ-chromebook-1). Amended the same day for tablet mode: REQ-chromebook-12, and pausing however the
 launcher comes forward (REQ-chromebook-6). Amended again on 2026-11-17: adding a service asks
-nothing, as the extension may run on every site from installation (REQ-chromebook-3). -->
+nothing, as the extension may run on every site from installation (REQ-chromebook-3). Amended on
+2026-12-31: the extension's button in Chrome's toolbar brings up the launcher too
+(REQ-chromebook-1), after Chrome dropped the shortcuts and left no other way in. -->
 
 ## REQ-chromebook-1: The launcher is one key away
 
@@ -28,6 +30,9 @@ A keyboard shortcut (Alt+Shift+H unless changed) brings up the launcher in its o
 window, from anywhere in Chrome: from a service's window, the way Home does on the TV
 (REQ-chromebook-6), or from ordinary browsing. There is never more than one launcher: asking for it
 again brings the open one forward.
+
+The extension's button in Chrome's toolbar does the same as the shortcut, so there is a way in when
+Chrome has no shortcut set for it (the project lead's request, 2026-12-31).
 
 Chrome stays a browser: the launcher does not replace the new tab page, and opening a new tab or
 window works as it always has. The launcher never takes over a window the project lead is browsing

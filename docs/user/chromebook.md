@@ -2,8 +2,8 @@
 id: docs-chromebook
 status: approved
 derived-from:
-  - design-chromebook: 96763e48b537
-  - story-chromebook-launcher: aeb2d1142c30
+  - design-chromebook: a356dd24e3ce
+  - story-chromebook-launcher: f9e8936396d6
   - story-chromebook-open-service: 29eca37df80b
   - story-chromebook-go-back: 3342b71ad5f4
   - story-chromebook-search: e76b0c88e535
@@ -36,6 +36,9 @@ Chrome Web Store; this is the only way to get it.
 **Quiet Launcher** appears in the list of extensions. Press **Alt+Shift+H**: the launcher opens,
 full screen, with no services yet.
 
+To keep a button for it in Chrome's toolbar as well, choose the extensions button (the puzzle
+piece) in the toolbar, then the pin beside **Quiet Launcher**.
+
 If Chrome says a shortcut could not be set, see [If something goes wrong](#if-something-goes-wrong).
 
 ## Add your services
@@ -57,7 +60,8 @@ choose **Edit services**, select it, and choose **Allow pausing**.
 
 ## Watch something
 
-1. Press **Alt+Shift+H** from anywhere in Chrome. The launcher comes up full screen. The window you
+1. Press **Alt+Shift+H** from anywhere in Chrome, or choose the **Quiet Launcher** button in Chrome's
+   toolbar. The launcher comes up full screen. The window you
    were browsing in stays as it was, behind it.
 2. Choose a service: click or tap it, or move to it with the arrow keys and press **Enter**.
 
@@ -169,10 +173,10 @@ stored is left behind.
 
 ## If something goes wrong
 
-- The launcher says a shortcut is used by something else, or Alt+Shift+H does nothing: another
-  extension or ChromeOS already uses those keys. Set different ones (see [Change the
-  shortcuts](#change-the-shortcuts)). Until then, the launcher's window can be reached with
-  Alt+Tab or the tablet-mode overview, and services' Home buttons still work.
+- The launcher says a shortcut is used by something else, or Alt+Shift+H does nothing: Chrome has no
+  shortcut set, or another extension or ChromeOS already uses those keys. Set them again, or set
+  different ones (see [Change the shortcuts](#change-the-shortcuts)). Until then, the **Quiet
+  Launcher** button in Chrome's toolbar opens the launcher, and services' Home buttons still work.
 - A video keeps playing when I go back: if the service says **Videos won't pause**, the extension's
   site access has been narrowed (see [Add your services](#add-your-services)). A few players start
   again by themselves; the launcher does not fight them.

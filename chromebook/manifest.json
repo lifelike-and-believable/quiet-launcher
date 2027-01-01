@@ -13,6 +13,9 @@
     "scripting",
     "favicon"
   ],
+  "action": {
+    "default_title": "Open the quiet launcher"
+  },
   "commands": {
     "go-home": {
       "suggested_key": {

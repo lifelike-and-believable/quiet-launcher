@@ -22,6 +22,8 @@ wherever I am in Chrome, so that I can switch from browsing to watching without 
 - The window I was browsing in is left as it was, and is there when I leave full screen or switch
   back to it.
 - If the launcher is already open, the shortcut brings that one forward; there is never a second.
+- Clicking or tapping Quiet Launcher's button in Chrome's toolbar does the same as the shortcut, and
+  works when no shortcut is set.
 - Opening a new tab or a new window in Chrome shows Chrome's own new tab page, not the launcher.
 - Everything on the launcher works with the keyboard alone, with the touchpad, and with the
   touchscreen.

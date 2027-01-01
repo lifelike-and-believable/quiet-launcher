@@ -3,10 +3,10 @@ id: spec-chromebook-one-service
 status: approved
 derived-from:
   - story-chromebook-open-service#acceptance-criteria: 314afdd4d079
-  - docs-chromebook#watch-something: a729d27f3661
+  - docs-chromebook#watch-something: b4399f2192d6
   - docs-chromebook#find-which-service-has-a-show: 01b59f5064c5
-  - design-chromebook#flow: e7083082e76d
-  - design-chromebook#how-it-works: ff584664a6b9
+  - design-chromebook#flow: dd483e66aeed
+  - design-chromebook#how-it-works: cdb034ed58ca
   - design-chromebook#layout: 62e7bd978b1c
 tests: [tests/chromebook]
 tests-commit: 089b592175ded629e41a4833253f487a823dade9
