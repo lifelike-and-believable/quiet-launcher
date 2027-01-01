@@ -8,6 +8,7 @@ derived-from:
   - design-chromebook#flow: dd483e66aeed
   - design-chromebook#how-it-works: cdb034ed58ca
 tests: [tests/chromebook]
+tests-commit: 25f7c54854e13145a6ab92eb4d32fc966b997c0e
 ---
 
 # The Chromebook launcher: the toolbar button
