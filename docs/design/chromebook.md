@@ -2,7 +2,7 @@
 id: design-chromebook
 status: approved
 derived-from:
-  - story-chromebook-launcher: aeb2d1142c30
+  - story-chromebook-launcher: f9e8936396d6
   - story-chromebook-open-service: 29eca37df80b
   - requirements-chromebook#REQ-chromebook-12: 0831b2aacc81
   - story-chromebook-go-back: 3342b71ad5f4
@@ -38,7 +38,8 @@ tablet-mode spike of 2026-11-17. -->
 
 1. From anywhere in Chrome, the viewer presses Alt+Shift+H. The launcher appears in its own
    full-screen window, with the first service selected; if it was already open, it comes forward
-   as it was.
+   as it was. The **Quiet Launcher** button in Chrome's toolbar does the same (the project lead's
+   request, 2026-12-31: Chrome had dropped the shortcuts, which left no way in).
 2. To watch: choose a service (click, tap, or move to it with the arrow keys and press Enter). It
    opens in its own full-screen window, or, if already open, comes back as it was left. Only one
    service is open at a time: opening a different one closes the window of the one that was open
@@ -190,6 +191,9 @@ site's own icon.
 - **The shortcuts**: two extension commands, `go-home` (suggested Alt+Shift+H) and `go-last`
   (suggested Alt+Shift+J), which work from any Chrome window; the spike confirmed both are free on
   the project lead's Chromebook.
+- **The toolbar button**: an extension action with no popup, whose tooltip is **Open the quiet
+  launcher**. Clicking it does exactly what `go-home` does. Chrome keeps it in the toolbar's
+  extensions menu until the viewer pins it; the extension cannot pin itself.
 - **Windows**: the launcher and each service are `popup` windows created full screen, so none has
   a tab strip; the spike showed switching windows never flashes Chrome's tabs or address bar. The
   service worker keeps a map from service to window in session storage, so it survives the worker
